@@ -1,3 +1,4 @@
 Welcome to the java-benchmarking wiki!
 
-[[Benchmarking best practices]]
+* [[Accuracy, precision and resolution]]
+* [[Benchmarking best practices]]
